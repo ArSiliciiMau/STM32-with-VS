@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug STM32 (ST-Link V2)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "stlink",
+            "serverpath": "C:/Users/Utente/AppData/Local/stm32cube/bundles/stlink-gdbserver/7.13.0+st.3/bin/ST-LINK_gdbserver.exe",
+            "gdbPath": "C:/Program Files (x86)/Arm/GNU Toolchain mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gdb.exe",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/Debug/STM32_VSC.elf",
+            "device": "STM32F303CC",
+            "interface": "swd",
+            "runToEntryPoint": "main",
+            "serverArgs": ["-v"],
+            "showDevDebugOutput": "raw"
+        }
+    ]
+}

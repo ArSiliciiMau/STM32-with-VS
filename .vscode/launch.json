@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+
+        {
+            // ---------------------------------------------------------------
+            // COSE DA CAMBIARE PER OGNI PROGETTO:
+            //   1. "executable"  → percorso del tuo .elf  (cambia il nome del progetto)
+            //   2. "device"      → codice esatto del tuo MCU (es. STM32F401CC, STM32G474RE)
+            // ---------------------------------------------------------------
+            "name": "Debug STM32 (ST-Link V2)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "stlink",
+
+            // Server ST-LINK bundled — non cambiare
+            "serverpath": "C:/Users/Utente/AppData/Local/stm32cube/bundles/stlink-gdbserver/7.13.0+st.3/bin/ST-LINK_gdbserver.exe",
+
+            // Toolchain ARM — non cambiare
+            "gdbPath": "C:/Program Files (x86)/Arm/GNU Toolchain mingw-w64-i686-arm-none-eabi/bin/arm-none-eabi-gdb.exe",
+
+            "cwd": "${workspaceFolder}",
+
+            // *** CAMBIA QUI: nome del file .elf (di solito = nome progetto CubeMX) ***
+            "executable": "${workspaceFolder}/build/Debug/STM32_VSC.elf",
+
+            // *** CAMBIA QUI: codice MCU esatto ***
+            "device": "STM32F303CC",
+
+            "interface": "swd",
+            "runToEntryPoint": "main",
+            "serverArgs": []
+        }
+    ]
+}
