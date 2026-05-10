@@ -1,0 +1,56 @@
+*.icf
+*.iex
+desktop.ini
+*.lnp
+*.lst
+*.map
+*.o
+*.scvd
+*.TMP
+/JLinkLog.txt
+# Escludi file di compilazione Keil
+*.obj
+*.o
+*.crf
+*.d
+*.lnp
+*.axf
+*.hex
+*.bin
+*.htm
+*.dep
+*.icf
+*.iex
+desktop.ini
+*.lnp
+*.lst
+*.map
+*.o
+*.scvd
+*.TMP
+*.tmp
+*.txt
+
+# Escludi impostazioni locali di Keil (interfaccia utente)
+*.uvguix.*
+*.uv2.bak
+*.uvopt.bak
+
+# Escludi file di report aziendali pesanti
+*.docx
+*.xlsx
+*.log
+*.zip
+*.rar
+stuff/
+Docs/
+Tools/
+
+# File di log e build
+*.log
+dist/
+build/
+
+# Ambiente virtuale Python
+venv/
+.venv/
